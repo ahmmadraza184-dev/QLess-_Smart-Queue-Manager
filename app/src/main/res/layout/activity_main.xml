@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Smart Queue Manager"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Current Serving Token"
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvCurrentToken"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="None"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#E3F2FD"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/etCustomerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter customer / visitor name"
+        android:inputType="textPersonName"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnGenerateToken"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Generate Token"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnCallNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Call Next"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvQueueCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Waiting in Queue: 0"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvQueueList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Queue is empty"
+        android:textSize="15sp"
+        android:textColor="#333333"
+        android:padding="12dp"
+        android:background="#FFFFFF" />
+
+</LinearLayout>
